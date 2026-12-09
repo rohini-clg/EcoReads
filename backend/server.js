@@ -1,6 +1,7 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
+require("dotenv").config();
 
 const authRoutes = require("./routes/authRoutes");
 const bookRoutes = require("./routes/bookRoutes");
@@ -23,9 +24,9 @@ app.use("/uploads", express.static("uploads"));
 /* ================= DATABASE ================= */
 
 mongoose
-  .connect("mongodb://127.0.0.1:27017/booksDB")
+  .connect(process.env.MONGO_URI)
   .then(() => {
-    console.log("✅ MongoDB Connected");
+    console.log("✅ MongoDB Atlas Connected");
   })
   .catch((err) => {
     console.log("❌ Database Error:", err);

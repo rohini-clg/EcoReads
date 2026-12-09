@@ -1,0 +1,16 @@
+
+/* Navbar shadow */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Navigation hover effect */
+.nav-link:hover {
+  color: #0d6efd !important;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  transition: 0.2s;
+}

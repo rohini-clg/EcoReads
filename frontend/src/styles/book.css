@@ -1,0 +1,37 @@
+
+.book-card{
+    transition:0.3s;
+    border-radius:15px;
+}
+
+.book-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+}
+
+.card-img-top{
+
+    transition:.4s;
+
+}
+
+.book-card:hover .card-img-top{
+
+    transform:scale(1.05);
+
+}
+
+.btn-primary{
+
+    border-radius:30px;
+
+}
+
+.badge{
+
+    font-size:12px;
+
+}
